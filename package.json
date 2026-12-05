@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-pm-kanban",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: /pm Kanban project management backed by a separate SQLite database",
+  "type": "module",
+  "main": "index.ts",
+  "exports": { ".": "./index.ts" },
+  "license": "MIT",
+  "keywords": ["opencode", "opencode-plugin", "kanban", "pm", "sqlite"],
+  "files": ["index.ts", "README.md", "LICENSE"]
+}
