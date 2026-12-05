@@ -31,7 +31,7 @@ Status aliases: `backlog`/`open`/`new`→todo, `wip`/`in-progress`/`active`→do
 
 ## Storage
 
-SQLite at `$PM_DB_PATH`, default `~/.local/share/opencode-pm-kanban/pm.db`. Inspect with:
+SQLite at `$PM_DB_PATH`, default `~/.local/share/opencode-pm-kanban/pm.db` (via `node:path`, so it works on Linux, macOS, and Windows; set `PM_DB_PATH` to any path, e.g. `C:\Users\me\kanban\pm.db` on Windows). Inspect with:
 
 ```sh
 sqlite3 "$PM_DB_PATH" 'select id,title,status from cards order by id'

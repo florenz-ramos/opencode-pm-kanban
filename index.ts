@@ -1,12 +1,12 @@
 import { DatabaseSync } from "node:sqlite"
 import { mkdirSync } from "node:fs"
 import { homedir } from "node:os"
-import { dirname } from "node:path"
+import { dirname, join } from "node:path"
 
 // /pm — Kanban project management in a SEPARATE SQLite database (not opencode's own DB).
 // DB path: env PM_DB_PATH, default <home>/.local/share/opencode-pm-kanban/pm.db
 
-const DB_PATH = process.env.PM_DB_PATH ?? homedir() + "/.local/share/opencode-pm-kanban/pm.db"
+const DB_PATH = process.env.PM_DB_PATH ?? join(homedir(), ".local", "share", "opencode-pm-kanban", "pm.db")
 const STATUSES = ["todo", "doing", "done"] as const
 type Status = (typeof STATUSES)[number]
 
